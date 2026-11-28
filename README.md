@@ -102,7 +102,7 @@ something that wakes up with the system, keeps notes, says good morning on its o
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Spaceswalker&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
+<img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Spaceswalker&theme=tokyonight" />
 
 </div>
 
