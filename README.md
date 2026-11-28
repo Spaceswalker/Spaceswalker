@@ -19,13 +19,12 @@
 
 ## 你好，我是 PassName 👋
 
-I'm a university student at **Beijing University of Posts and Telecommunications (BUPT)**, based in Beijing.
-I like **ACGN**, and I like writing code that actually runs on someone's machine.
+北京邮电大学在读，人在北京。喜欢 ACGN，也喜欢把想法真的做成能跑起来的东西。
 
-中文也说：一名北邮在读学生，喜欢 ACGN，喜欢把想法真的做成能跑起来的东西。
+I study at **Beijing University of Posts and Telecommunications (BUPT)**, live in Beijing,
+and spend most of my free time on ACGN and on side projects that end up running on someone's machine.
 
-My favourite kind of project: **an AI character that remembers you.** Not a demo with a chat box —
-something that wakes up with the system, keeps notes, says good morning on its own, and has a face on your desktop.
+我现在做的是一只会记住人的 AI 角色：开机自己醒，会记事，会主动说话，桌面上还有一张脸。
 
 ---
 
@@ -36,7 +35,7 @@ something that wakes up with the system, keeps notes, says good morning on its o
 <td width="50%" valign="top">
 
 ### 🐳 [SmallWhale](https://github.com/Spaceswalker/SmallWhale)
-一个「会记事、说话像人」的 QQ AI 陪伴角色的**可复现工程**。
+把「会记事、说话像人」的 QQ AI 陪伴角色，做成一套别人能自己跑起来的工程。
 
 - 长期记忆：抽取 → 检索 → 注入 → 遗忘，带蛋糕打分
 - 每日日记：只写当天真实发生的事，500 字
@@ -108,11 +107,11 @@ something that wakes up with the system, keeps notes, says good morning on its o
 
 ---
 
-## 一些想法 · A few things I believe
+## 一些想法
 
-> - 记忆不是把聊天记录存下来，而是**在想起来的时候说得出细节**。
-> - 「说话像人」不靠更大的模型，靠**取舍**：少一句比多一句难。
-> - 开源不是把代码扔上去，是让陌生人**照着文档能跑起来**。
+> - 记忆做得好不好，我只问一句：他问起昨晚，她答得出细节吗。
+> - 让她说话像人，我花最多时间的地方是删句子。少说一句比多说一句难。
+> - 开源最要紧的一点，是陌生人照着文档能把东西跑起来。
 
 ---
 
