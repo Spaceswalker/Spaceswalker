@@ -24,7 +24,7 @@
 I study at **Beijing University of Posts and Telecommunications (BUPT)**, live in Beijing,
 and spend most of my free time on ACGN and on side projects that end up running on someone's machine.
 
-我现在做的是一只会记住人的 AI 角色：开机自己醒，会记事，会主动说话，桌面上还有一张脸。
+What I'm building right now is an AI character that remembers people: she wakes up with the machine, keeps notes, starts conversations on her own, and has a face on my desktop.
 
 ---
 
@@ -35,12 +35,12 @@ and spend most of my free time on ACGN and on side projects that end up running 
 <td width="50%" valign="top">
 
 ### 🐳 [SmallWhale](https://github.com/Spaceswalker/SmallWhale)
-把「会记事、说话像人」的 QQ AI 陪伴角色，做成一套别人能自己跑起来的工程。
+A QQ AI companion that remembers things and talks like a person, packaged so someone else can actually run it.
 
-- 长期记忆：抽取 → 检索 → 注入 → 遗忘，带蛋糕打分
-- 每日日记：只写当天真实发生的事，500 字
-- 说话治理：人设禁令 + 正则过滤 + 离线回归
-- 一键开机：QQ → NapCat → AstrBot 的守护链
+- Long-term memory: extract → retrieve → inject → forget, with a score on every memory
+- Daily diary: only what really happened that day, about 500 characters
+- Speech control: persona bans, regex filters, and offline regression runs
+- Boot chain: a watchdog that starts QQ, NapCat and AstrBot in order
 
 `Python` · `AstrBot` · `NapCat` · `OneBot v11`
 
@@ -52,17 +52,17 @@ and spend most of my free time on ACGN and on side projects that end up running 
 <td width="50%" valign="top">
 
 ### 📝 [blog](https://github.com/Spaceswalker/blog)
-个人博客的源码（Hexo + Shoka），随手记下踩过的坑。
+Source of my personal blog (Hexo + Shoka). Mostly notes on things that broke.
 
-- 折腾记录：Live2D 桌宠、QQ 机器人、部署
-- 偶尔也写点跟代码无关的东西
+- Tinkering logs: Live2D desktop pet, QQ bots, deployment
+- Occasionally something that has nothing to do with code
 
 `JavaScript` · `Hexo` · `Shoka`
 
 <br/>
 
-> 桌面那只会眨眼、会歪头、会被戳的 Live2D，
-> 就是她本人。
+> The Live2D on my desktop blinks, tilts her head, and reacts when poked.
+> That one is her.
 
 </td>
 </tr>
@@ -88,30 +88,11 @@ and spend most of my free time on ACGN and on side projects that end up running 
 
 ---
 
-## GitHub 数据 · Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Spaceswalker&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Spaceswalker&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Spaceswalker&theme=tokyonight&hide_border=true&date_format=%5BY.%5Dn.j" />
-
-<br/>
-
-<img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Spaceswalker&theme=tokyonight" />
-
-</div>
-
----
-
 ## 一些想法
 
-> - 记忆做得好不好，我只问一句：他问起昨晚，她答得出细节吗。
-> - 让她说话像人，我花最多时间的地方是删句子。少说一句比多说一句难。
-> - 开源最要紧的一点，是陌生人照着文档能把东西跑起来。
+> - Whether a memory system is any good, I ask one question: when he mentions last night, can she answer with details.
+> - Making her sound human is mostly deleting sentences. Saying less is harder than saying more.
+> - For open source, the thing that matters is that a stranger can follow the docs and get it running.
 
 ---
 
@@ -119,6 +100,6 @@ and spend most of my free time on ACGN and on side projects that end up running 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:6366f1,100:0ea5e9&height=120&section=footer" width="100%" />
 
-<sub>Thanks for stopping by — 谢谢你来看一眼 ✨</sub>
+<sub>Thanks for stopping by ✨</sub>
 
 </div>
